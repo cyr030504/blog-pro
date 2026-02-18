@@ -1,0 +1,95 @@
+:root {
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-image-filter: blur(8px);
+  --vp-c-bg: #fff;
+  --theme-color: #056a89; /* 清新的绿色主题 */
+}
+
+/* 隐藏默认的首页内容 */
+.VPHome .VPContent .VPHomeHero, .VPHome .VPContent .VPHomeFeatures {
+  display: none;
+}
+
+.home-wrapper {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 64px;
+}
+
+.hero-info {
+  max-width: 600px;
+}
+
+.author-name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--theme-color);
+}
+
+.motto {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 40px;
+}
+
+.tags {
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 24px;
+}
+
+.hero-avatar img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #f0f0f0;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background-color: #f9f9f9;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+}
+
+.card-content {
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.card a {
+  text-decoration: none;
+  color: inherit;
+}
