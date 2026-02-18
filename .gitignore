@@ -1,2 +1,6 @@
 # 忽略 node_modules 目录
 node_modules
+
+# VitePress 构建产物
+docs/.vitepress/dist
+docs/.vitepress/cache
